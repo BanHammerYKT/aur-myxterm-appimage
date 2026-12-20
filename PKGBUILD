@@ -3,7 +3,7 @@
 # Maintainer: BanHammer  <no@e.mail>
 
 pkgname="myxterm-appimage"
-pkgver=0.1.3
+pkgver=0.1.5
 pkgrel=1
 pkgdesc="Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, built-in RDP tab, VNC via your viewer. Rust + GPUI."
 arch=('x86_64')
